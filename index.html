@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+
+<title>Bikrant Bhai | Official Telegram</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '1727179232531592');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1727179232531592&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+body:before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, #66500044, transparent 35%),
+    radial-gradient(circle at 80% 80%, #00ff8820, transparent 35%);
+  pointer-events: none;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  margin: auto;
+  padding: 35px 18px;
+  text-align: center;
+}
+
+/* BRAND */
+
+.top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffe680, #b8860b);
+  color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  font-weight: 900;
+  box-shadow: 0 0 25px #ffd70055;
+}
+
+.brand {
+  text-align: left;
+}
+
+.brand h3 {
+  font-size: 21px;
+  color: #ffd76a;
+  letter-spacing: 1px;
+}
+
+.brand p {
+  font-size: 10px;
+  color: #aaa;
+  letter-spacing: 3px;
+  margin-top: 5px;
+}
+
+/* MAIN CARD */
+
+.hero {
+  padding: 35px 20px;
+  border: 1px solid #6c561c;
+  border-radius: 25px;
+  background: linear-gradient(145deg, #17130b, #080808 65%);
+  box-shadow: 0 0 40px #d4a01715;
+}
+
+.badge {
+  display: inline-block;
+  padding: 9px 16px;
+  border-radius: 30px;
+  border: 1px solid #b99a42;
+  color: #ffdc75;
+  background: #b8860b15;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(32px, 8vw, 48px);
+  font-weight: 900;
+  line-height: 1.2;
+  background: linear-gradient(
+    180deg,
+    #fff5bb,
+    #ffd44f,
+    #b8860b
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 3px 10px #d49a1840);
+}
+
+.subtitle {
+  margin-top: 15px;
+  color: #b9b9b9;
+  font-size: 14px;
+  letter-spacing: 3px;
+}
+
+/* TELEGRAM BUTTON */
+
+.join {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  width: 100%;
+  margin-top: 30px;
+  padding: 21px 15px;
+  border-radius: 17px;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 900;
+  color: #06170c;
+  background: linear-gradient(
+    135deg,
+    #a8ffbd,
+    #00e676,
+    #00b956
+  );
+  border: 1px solid #80ffab;
+  box-shadow: 0 0 25px #00e67640;
+  transition: .25s;
+  animation: glow 2s infinite;
+}
+
+.join:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 0 35px #00ff8870;
+}
+
+.telegram-icon {
+  width: 30px;
+  height: 30px;
+}
+
+/* DISCLAIMER */
+
+.disclaimer {
+  margin-top: 35px;
+  padding: 20px 17px;
+  border: 1px solid #292929;
+  border-radius: 16px;
+  background: #101010;
+  text-align: left;
+}
+
+.disclaimer h4 {
+  color: #e8bd4d;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.disclaimer p {
+  color: #aaa;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.footer {
+  margin-top: 25px;
+  color: #888;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.footer span {
+  color: #e8bd4d;
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 15px #00e67630;
+  }
+  50% {
+    box-shadow: 0 0 28px #00e67670;
+  }
+}
+
+@media(max-width:380px) {
+  .join {
+    font-size: 17px;
+  }
+
+  .container {
+    padding: 25px 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="top">
+    <div class="logo">B</div>
+
+    <div class="brand">
+      <h3>BIKRANT BHAI</h3>
+      <p>OFFICIAL CHANNEL</p>
+    </div>
+  </div>
+
+  <section class="hero">
+
+    <div class="badge">
+      ✦ WELCOME TO OFFICIAL CHANNEL ✦
+    </div>
+
+    <h1>BIKRANT BHAI</h1>
+
+    <div class="subtitle">
+      KALYAN MATKA
+    </div>
+
+  </section>
+
+  <a
+    class="join"
+    href="https://t.me/+ilUaC8FTFT44ZDNl"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+
+    <svg
+      class="telegram-icon"
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M21.7 4.4 18.6 19c-.2 1-1 1.2-1.8.7l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.3L6 12.2 1.2 10.7c-1-.3-1-1 .2-1.5L20 2c.9-.3 1.9.2 1.7 2.4Z"/>
+    </svg>
+
+    JOIN TELEGRAM NOW
+
+  </a>
+
+  <!-- DISCLAIMER -->
+
+  <div class="disclaimer">
+
+    <h4>DISCLAIMER</h4>
+
+    <p>
+      This website is for informational and entertainment purposes only.
+      We do not guarantee any winning numbers, results, or financial returns.
+      Matka and betting activities involve financial risk and may be illegal
+      in some locations. Users are responsible for following applicable
+      local laws. Please play responsibly. 18+ only.
+    </p>
+
+  </div>
+
+  <div class="footer">
+    ✦ <span>BIKRANT BHAI</span> ✦
+  </div>
+
+</div>
+
+</body>
+</html>
